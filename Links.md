@@ -35,6 +35,7 @@
 * [[PostgreSQL|http://www.postgresql.org/]]
   * [[momoko|https://github.com/FSX/momoko]] - [[psycopg|http://initd.org/psycopg/]] wrapper.
   * [[adb|https://github.com/ovidiucp/pymysql-benchmarks]] - [[adisp|https://launchpad.net/adisp]]/[[psycopg|http://initd.org/psycopg/]] based
+  * [[queries|https://github.com/gmr/queries]] - [[psycopg|http://initd.org/psycopg/]] wrapper with an eye on ease of use.
 * [[RabbitMQ|http://www.rabbitmq.com]]
   * [[Pika|https://github.com/pika/pika]]
 * [[Redis|http://redis.io/]]
