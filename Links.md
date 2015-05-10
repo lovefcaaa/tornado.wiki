@@ -40,6 +40,7 @@
   * [[Pika|https://github.com/pika/pika]]
 * [[Redis|http://redis.io/]]
   * [[tornado-redis|https://github.com/leporo/tornado-redis]] (fork of [[brukva|https://github.com/evilkost/brukva]])
+  * [[tornadis|https://github.com/thefab/tornadis]]
 * [[Socket.IO|http://socket.io/]]
   * [[tornadio2|https://github.com/MrJoes/tornadio2]]
 * Socks5 Proxy Server
